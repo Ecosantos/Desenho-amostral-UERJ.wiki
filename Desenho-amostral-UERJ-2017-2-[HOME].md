@@ -10,7 +10,7 @@ O site segue a seguinte organização:
 
 Pasta | Arquivo
 ------ | -------
-Scripts | scripts brutos para serem rodados em sala de aula
+[Scripts](https://github.com/Ecosantos/Desenho-amostral-UERJ/tree/master/Scripts) | scripts brutos para serem rodados em sala de aula
 Aulas | Scripts trabalhados e detalhados para estudo individual
 Dados | Dados utilizados durante as aulas
 Artigos | Leituras sugeridas 
