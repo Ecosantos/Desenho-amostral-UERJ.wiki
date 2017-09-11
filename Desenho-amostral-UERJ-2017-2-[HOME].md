@@ -46,4 +46,4 @@ Alguns pacotes disponíveis para você procurar métodos, técnicas e exemplos: 
 
 
 
-![#UERJRESISTE](https://twibbon.blob.core.windows.net/twibbon/2016/64/1bf378b8-072f-444c-8071-2393ebe1fe0b.png)
+![#UERJRESISTE](https://cdn-az.allevents.in/banners/0372e1f34e80208d8f9fc2b6b1bbe653)
