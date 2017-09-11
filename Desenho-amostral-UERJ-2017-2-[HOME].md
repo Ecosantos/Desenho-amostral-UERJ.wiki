@@ -44,3 +44,6 @@ Lembrando que o Rstudio é apenas uma "mascara" para o R, então ele deve ser in
 
 Alguns pacotes disponíveis para você procurar métodos, técnicas e exemplos: https://cran.r-project.org/web/packages/available_packages_by_date.html
 
+
+
+![#UERJRESISTE](https://twibbon.blob.core.windows.net/twibbon/2016/64/1bf378b8-072f-444c-8071-2393ebe1fe0b.png)
