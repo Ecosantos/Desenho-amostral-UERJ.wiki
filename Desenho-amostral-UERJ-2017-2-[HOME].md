@@ -48,6 +48,6 @@ Alguns pacotes disponíveis para você procurar métodos, técnicas e exemplos: 
 
 
 
-## ___________________________________________________________________________________________
+## ______________________________________________________________________
 
 ![#UERJRESISTE](https://cdn-az.allevents.in/banners/0372e1f34e80208d8f9fc2b6b1bbe653)
