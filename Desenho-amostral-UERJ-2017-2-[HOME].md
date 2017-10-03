@@ -8,6 +8,9 @@ A disciplina é ministrada por mim e pela professora responsável Dra. Helena Be
 O site segue a seguinte organização:
 
 
+<a href="https://raw.githubusercontent.com/Ecosantos/Desenho-amostral-UERJ/master/Dados/Alunos%20idade.txt">Download File</a>
+
+
 Pasta | Arquivo
 ------ | -------
 [Scripts](https://github.com/Ecosantos/Desenho-amostral-UERJ/tree/master/Scripts) | scripts brutos para serem rodados em sala de aula
