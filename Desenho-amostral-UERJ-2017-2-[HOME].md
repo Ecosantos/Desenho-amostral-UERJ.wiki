@@ -8,15 +8,6 @@ A disciplina é ministrada por mim e pela professora responsável Dra. Helena Be
 O site segue a seguinte organização:
 
 
-<a href="https://raw.githubusercontent.com/Ecosantos/Desenho-amostral-UERJ/master/Dados/Alunos%20idade.txt"download>Download File</a>
-<a href="https://raw.githubusercontent.com/Ecosantos/Desenho-amostral-UERJ/master/Dados/Alunos%20idade.txt">AAAAA</a>
-
-<a href="https://raw.githubusercontent.com/Ecosantos/Desenho-amostral-UERJ/master/Scripts/Descrevendo%20os%20dados%20-%20Parte%201%20-%20Estatistica%20descritiva.R">Download File</a>
-
-<a href="https://raw.githubusercontent.com/Ecosantos/Desenho-amostral-UERJ/master/Scripts/Introdu%C3%A7%C3%A3o%20ao%20R%20-%20parte%202.R">style.css</a>
-
-
-
 Pasta | Arquivo
 ------ | -------
 [Scripts](https://github.com/Ecosantos/Desenho-amostral-UERJ/tree/master/Scripts) | scripts brutos para serem rodados em sala de aula
